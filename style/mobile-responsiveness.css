@@ -33,11 +33,11 @@
 }
 
 @media (max-width: 1024px) {
-    nav {
+    header nav {
         padding-inline: 5%;
     }
 
-    nav ul {
+    header nav ul {
         gap: 20px;
     }
 
@@ -57,15 +57,15 @@
 }
 
 @media (max-width: 860px) {
-    nav {
+    header nav {
         height: 68px;
     }
 
-    nav ul {
+    header nav ul {
         gap: 14px;
     }
 
-    nav li a {
+    header nav li a {
         font-size: 0.88rem;
     }
 
