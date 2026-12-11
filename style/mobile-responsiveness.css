@@ -1,0 +1,609 @@
+/* Relocated mobile and responsive rules */
+
+/* Home page */
+@media (max-width: 900px) {
+    .pricing-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .pricing-section {
+        padding: 72px 6%;
+    }
+
+    .pricing-grid {
+        grid-template-columns: 1fr;
+        gap: 26px;
+    }
+
+    .site-footer {
+        grid-template-columns: 1fr;
+        padding: 48px 6% 22px;
+    }
+
+    .footer-nav {
+        flex-wrap: wrap;
+        padding-top: 0;
+    }
+
+    .footer-bottom {
+        grid-column: 1;
+    }
+}
+
+@media (max-width: 1024px) {
+    nav {
+        padding-inline: 5%;
+    }
+
+    nav ul {
+        gap: 20px;
+    }
+
+    .hero-section {
+        padding-inline: 5%;
+        gap: 32px;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(3rem, 7vw, 4.5rem);
+    }
+
+    .pricing-section,
+    .about-section {
+        padding-inline: 5%;
+    }
+}
+
+@media (max-width: 860px) {
+    nav {
+        height: 68px;
+    }
+
+    nav ul {
+        gap: 14px;
+    }
+
+    nav li a {
+        font-size: 0.88rem;
+    }
+
+    .signup-button {
+        padding: 9px 13px;
+        font-size: 0.88rem;
+    }
+
+    .hero-section {
+        min-height: auto;
+        grid-template-columns: 1fr;
+        padding-top: 64px;
+        padding-bottom: 48px;
+    }
+
+    .hero-content {
+        max-width: 680px;
+    }
+
+    .hero-visual {
+        min-height: 390px;
+    }
+
+    .chat-card {
+        width: min(420px, 88%);
+    }
+
+    .about-section {
+        min-height: auto;
+    }
+
+    .about-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .pricing-grid {
+        max-width: 760px;
+        margin-inline: auto;
+    }
+
+    .site-footer {
+        padding-inline: 5%;
+    }
+}
+
+@media (max-width: 680px) {
+    nav {
+        height: 64px;
+        padding-inline: 4.5%;
+    }
+
+    .nav-brand {
+        width: 118px;
+        height: 52px;
+    }
+
+    nav ul {
+        display: none;
+    }
+
+    .signup-button {
+        padding: 10px 12px;
+        white-space: nowrap;
+    }
+
+    .hero-section {
+        padding: 48px 5.5% 36px;
+        gap: 18px;
+    }
+
+    .hero-badge {
+        margin-bottom: 16px;
+        font-size: 0.78rem;
+    }
+
+    .hero-content h1 {
+        max-width: 540px;
+        font-size: clamp(2.55rem, 12vw, 4.2rem);
+        line-height: 1;
+    }
+
+    .hero-description {
+        margin-top: 18px;
+        font-size: 1rem;
+        line-height: 1.62;
+    }
+
+    .hero-actions {
+        margin-top: 24px;
+        flex-wrap: wrap;
+    }
+
+    .hero-actions a {
+        flex: 1 1 150px;
+        text-align: center;
+    }
+
+    .hero-stats {
+        margin-top: 32px;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .hero-stats strong {
+        font-size: 1.15rem;
+    }
+
+    .hero-stats span {
+        font-size: 0.78rem;
+    }
+
+    .hero-visual {
+        min-height: 330px;
+    }
+
+    .glow {
+        width: 270px;
+        height: 270px;
+    }
+
+    .chat-card {
+        width: min(360px, 92%);
+        padding: 18px;
+        border-radius: 20px;
+    }
+
+    .chat-message {
+        max-width: 88%;
+    }
+
+    .pricing-section,
+    .about-section {
+        padding-inline: 5.5%;
+    }
+
+    .pricing-heading {
+        margin-bottom: 36px;
+    }
+
+    .pricing-heading h2,
+    .about-section h2 {
+        font-size: clamp(2.25rem, 10vw, 3.25rem);
+    }
+
+    .pricing-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .pricing-card {
+        padding: 26px 22px;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-grid-card {
+        padding: 20px;
+    }
+
+    .footer-nav {
+        gap: 18px;
+    }
+}
+
+@media (max-width: 380px) {
+    .nav-brand {
+        width: 104px;
+    }
+
+    .signup-button {
+        padding-inline: 9px;
+        font-size: 0.78rem;
+    }
+
+    .hero-stats {
+        gap: 8px;
+    }
+
+    .hero-stats strong {
+        font-size: 1.05rem;
+    }
+
+    .hero-stats span {
+        font-size: 0.72rem;
+    }
+}
+
+/* Service page */
+body.service-page {
+    @media (max-width: 850px) {
+    .hero {
+        min-height: 540px;
+        grid-template-columns: minmax(0, 1fr) minmax(260px, 0.85fr);
+        gap: 10px;
+    }
+
+    .hero h1 {
+        font-size: clamp(3rem, 7vw, 4.7rem);
+    }
+
+    .hero-art {
+        transform: scale(0.85);
+    }
+
+    .service-card,
+    .service-card:nth-child(n + 4) {
+        grid-column: span 3;
+    }
+
+    .section-heading {
+        align-items: start;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .section-intro {
+        max-width: 500px;
+    }
+}
+
+@media (max-width: 700px) {
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 5px;
+    }
+
+    .hero-art {
+        width: 100%;
+        max-width: 480px;
+        min-height: 390px;
+        margin: 0 auto;
+        transform: scale(0.88);
+    }
+}
+
+@media (max-width: 600px) {
+    .site-nav {
+        width: 90%;
+        min-height: 70px;
+    }
+
+    .brand {
+        font-size: 1.45rem;
+    }
+
+    .nav-links {
+        gap: 16px;
+    }
+
+    .nav-links li:first-child {
+        display: none;
+    }
+
+    .nav-links a {
+        font-size: 0.76rem;
+    }
+
+    .nav-cta {
+        gap: 7px;
+        padding: 9px 10px;
+        font-size: 0.74rem;
+    }
+
+    .hero {
+        width: 88%;
+        padding: 64px 0 92px;
+        grid-template-columns: 1fr;
+        gap: 5px;
+    }
+
+    .hero h1 {
+        font-size: clamp(3.5rem, 13vw, 5rem);
+    }
+
+    .hero-description {
+        max-width: 430px;
+        font-size: 0.94rem;
+    }
+
+    .hero-note {
+        margin-top: 25px;
+    }
+
+    .hero-art {
+        min-height: 320px;
+        margin: 0 -25px;
+        transform: scale(0.82);
+    }
+
+    .orbit-two {
+        width: 390px;
+        height: 390px;
+    }
+
+    .note-top {
+        right: 2%;
+    }
+
+    .note-bottom {
+        left: 2%;
+    }
+
+    .scroll-cue {
+        bottom: 21px;
+    }
+
+    .services-section {
+        padding: 75px 6% 80px;
+    }
+
+    .section-heading h2 {
+        font-size: 2.7rem;
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .service-card,
+    .service-card:nth-child(n + 4) {
+        min-height: 300px;
+        grid-column: auto;
+    }
+
+    .service-card h3 {
+        font-size: 1.55rem;
+    }
+
+    .service-card > p {
+        max-width: 420px;
+        font-size: 0.85rem;
+    }
+
+    .hook-list {
+        max-width: 430px;
+    }
+
+    .approach-section {
+        width: 88%;
+        padding: 78px 0;
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .approach-mark {
+        width: 90px;
+        height: 90px;
+        font-size: 3.25rem;
+    }
+
+    .approach-section h2 {
+        font-size: 2.45rem;
+    }
+
+    .contact-section {
+        padding: 55px 6%;
+        align-items: start;
+        flex-direction: column;
+    }
+
+    .contact-section h2 {
+        font-size: 2.7rem;
+    }
+
+    .site-footer {
+        width: 88%;
+        min-height: 105px;
+        flex-wrap: wrap;
+        padding: 18px 0;
+    }
+
+    .site-footer p {
+        order: 1;
+        flex-basis: 100%;
+    }
+}
+
+@media (max-width: 820px) {
+    .site-nav {
+        min-height: 72px;
+    }
+
+    .nav-links {
+        gap: 18px;
+    }
+
+    .hero {
+        min-height: auto;
+        grid-template-columns: 1fr;
+        padding-bottom: 76px;
+    }
+
+    .hero-copy {
+        max-width: 620px;
+    }
+
+    .hero-art {
+        width: 100%;
+        max-width: 520px;
+        margin-inline: auto;
+        transform: none;
+    }
+
+    .approach-section {
+        grid-template-columns: 120px 1fr;
+    }
+
+    .approach-mark {
+        width: 112px;
+        height: 112px;
+        font-size: 4rem;
+    }
+}
+
+@media (max-width: 620px) {
+    .site-nav {
+        width: 90%;
+        min-height: 68px;
+    }
+
+    .nav-logo {
+        width: 118px;
+        height: 52px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links li:nth-child(3) {
+        display: none;
+    }
+
+    .nav-cta {
+        padding-inline: 10px;
+    }
+
+    .hero {
+        width: 90%;
+        padding-top: 52px;
+    }
+
+    .hero h1 {
+        font-size: clamp(3rem, 14vw, 4.5rem);
+    }
+
+    .hero-art {
+        min-height: 340px;
+        margin-inline: 0;
+    }
+
+    .orbit-one {
+        width: 300px;
+        height: 300px;
+    }
+
+    .orbit-two {
+        width: 350px;
+        height: 350px;
+    }
+
+    .content-preview {
+        width: min(330px, 82%);
+    }
+
+    .floating-note {
+        max-width: 210px;
+    }
+
+    .section-heading {
+        margin-bottom: 28px;
+    }
+
+    .service-card,
+    .service-card:nth-child(n + 4) {
+        min-height: 280px;
+    }
+
+    .approach-section {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-section {
+        gap: 24px;
+    }
+}
+
+@media (max-width: 460px) {
+    .nav-links {
+        display: none;
+    }
+
+    .hero {
+        padding-top: 42px;
+    }
+
+    .hero-description {
+        font-size: 0.95rem;
+    }
+
+    .hero-art {
+        min-height: 300px;
+    }
+
+    .content-preview {
+        width: min(300px, 84%);
+        min-height: 250px;
+    }
+
+    .note-top {
+        top: 32px;
+    }
+
+    .note-bottom {
+        bottom: 24px;
+    }
+
+    .site-footer {
+        align-items: flex-start;
+        flex-direction: column;
+        justify-content: center;
+        padding-block: 24px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+    }
+}
+}
