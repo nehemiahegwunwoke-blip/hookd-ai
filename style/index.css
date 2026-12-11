@@ -37,6 +37,14 @@ nav {
     border-bottom: 1px solid #eaecf0;
 }
 
+.primary-nav {
+    position: relative;
+}
+
+.menutoggle {
+    display: none;
+}
+
 nav h2 {
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     font-size: 1.6rem;
