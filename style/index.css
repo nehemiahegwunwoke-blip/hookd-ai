@@ -751,7 +751,7 @@ header nav li a:hover::after {
 .site-footer {
     padding: 56px 8% 24px;
     display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-columns: minmax(0, 1fr) auto auto;
     align-items: start;
     gap: 36px;
     color: #d0d5dd;
@@ -780,6 +780,39 @@ header nav li a:hover::after {
     margin-top: 12px;
     color: #98a2b3;
     line-height: 1.6;
+}
+
+.footer-email {
+    min-width: 220px;
+    padding-top: 10px;
+}
+
+.footer-email-label {
+    margin-bottom: 8px;
+    color: #98a2b3;
+    font-size: 0.82rem;
+}
+
+.footer-email a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #89cdf7;
+    font-size: 1.05rem;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.footer-email a span {
+    transition: transform 180ms ease;
+}
+
+.footer-email a:hover {
+    color: #c2e8ff;
+}
+
+.footer-email a:hover span {
+    transform: translate(2px, -2px);
 }
 
 .footer-nav {

@@ -777,3 +777,9 @@ a {
     align-items: center;
     font-size: 0.76rem;
 }
+
+.site-footer .footer-email {
+    color: #174876;
+    font-size: 0.78rem;
+    font-weight: 800;
+}
