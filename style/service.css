@@ -1,12 +1,12 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
 
 :root {
-    --ink: #17172b;
-    --muted: #69697c;
-    --purple: #6a5af9;
-    --lime: #d7f45b;
-    --paper: #fbfaf7;
-    --line: #e9e7e2;
+    --ink: #0d1a2d;
+    --muted: #60748a;
+    --purple: #63b3e6;
+    --lime: #89cdf7;
+    --paper: #f4f8fb;
+    --line: #d8e4ee;
 }
 
 * {
@@ -306,7 +306,7 @@ a {
 .preview-bars span {
     flex: 1;
     height: 38%;
-    background: linear-gradient(0deg, #6a5af9, #a69bff);
+    background: linear-gradient(0deg, #1b548c, #63b3e6);
     border-radius: 3px 3px 0 0;
 }
 
@@ -386,7 +386,7 @@ a {
 
 .services-section {
     padding: 104px max(6%, calc((100% - 1200px) / 2)) 112px;
-    background: #f1f0eb;
+    background: #edf4f8;
 }
 
 .section-heading {
@@ -499,7 +499,7 @@ a {
 }
 
 .strategy-card {
-    background: #eeecff;
+    background: #dceaf5;
 }
 
 .strategy-card .card-icon {
@@ -527,12 +527,12 @@ a {
 }
 
 .setup-card {
-    background: #f9f5ed;
+    background: #edf5fa;
 }
 
 .setup-card .card-icon {
-    color: #55432e;
-    background: #efe5d2;
+    color: #174876;
+    background: #c3ddef;
 }
 
 .profile-preview {
@@ -552,7 +552,7 @@ a {
     height: 34px;
     place-items: center;
     color: white;
-    background: linear-gradient(140deg, #f3ba83, #b9664c);
+    background: linear-gradient(140deg, #63b3e6, #1b548c);
     border-radius: 50%;
     font-family: 'Manrope', Arial, sans-serif;
     font-size: 0.9rem;
@@ -569,17 +569,17 @@ a {
 }
 
 .profile-preview span {
-    color: #6c9471;
+    color: #174876;
     font-size: 0.61rem;
 }
 
 .growth-card {
-    background: #e9f3ea;
+    background: #dbeaf5;
 }
 
 .growth-card .card-icon {
-    color: #36714a;
-    background: #d5e9d8;
+    color: #174876;
+    background: #bddaf0;
 }
 
 .growth-visual {
@@ -592,7 +592,7 @@ a {
 .growth-labels {
     display: flex;
     justify-content: space-between;
-    color: #777d74;
+    color: #60748a;
     font-size: 0.48rem;
     font-weight: 700;
     letter-spacing: 0.05em;
@@ -605,13 +605,13 @@ a {
     display: flex;
     align-items: end;
     justify-content: space-around;
-    border-bottom: 1px solid #dce5d8;
+    border-bottom: 1px solid #bdd4e4;
 }
 
 .growth-graph span:not(.graph-end) {
     width: 7%;
     height: 18%;
-    background: #9dc8a1;
+    background: #63a6d1;
     border-radius: 2px 2px 0 0;
 }
 
@@ -625,7 +625,7 @@ a {
     position: absolute;
     top: 3px;
     right: 2px;
-    color: #36714a;
+    color: #174876;
     font-size: 1.25rem;
     font-weight: 700;
 }
@@ -635,12 +635,12 @@ a {
 }
 
 .management-card {
-    background: #f3efff;
+    background: #e3eef7;
 }
 
 .management-card .card-icon {
-    color: #674daf;
-    background: #e6dcff;
+    color: #174876;
+    background: #bddaf0;
 }
 
 .process-list {
@@ -658,17 +658,17 @@ a {
 }
 
 .reporting-card {
-    background: #fbf0e9;
+    background: #eef5f9;
 }
 
 .reporting-card .card-icon {
-    color: #a75836;
-    background: #f4dfd2;
+    color: #174876;
+    background: #c3ddef;
 }
 
 .report-tags span {
-    color: #805c4b;
-    border-color: rgba(167, 88, 54, 0.14);
+    color: #174876;
+    border-color: rgba(27, 84, 140, 0.14);
 }
 
 .card-arrow {
