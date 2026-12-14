@@ -193,6 +193,14 @@
   .portrait {
     height: 360px;
   }
+  .enquiry-section {
+    grid-template-columns: 1fr;
+    gap: 36px;
+    padding: 76px 5%;
+  }
+  .enquiry-intro h2 {
+    font-size: clamp(2.7rem, 10vw, 4.2rem);
+  }
   .site-footer {
     padding-inline: 5%;
     grid-template-columns: 1fr 1fr;
@@ -288,6 +296,21 @@
   }
   .faq-list summary {
     font-size: 0.95rem;
+  }
+  .enquiry-form {
+    padding: 22px 16px;
+  }
+  .enquiry-form-heading {
+    flex-direction: column;
+  }
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+  .form-full {
+    grid-column: 1;
+  }
+  .enquiry-email {
+    font-size: 0.82rem;
   }
   .site-footer {
     grid-template-columns: 1fr;
