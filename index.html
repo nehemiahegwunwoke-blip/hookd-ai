@@ -3,189 +3,186 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description" content="Explore Hookd AI monthly plans for AI-assisted social media content, strategy and growth.">
-    <title>Hookd AI | Social Media Plans</title>
+    <meta name="description" content="Hookd is an AI-assisted social media management and growth studio for growing businesses.">
+    <title>Hookd | Social media management &amp; growth studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style/index.css">
     <link rel="stylesheet" href="style/mobile-responsiveness.css">
 </head>
-<body class="home-page">
-    <header>
-        <nav class="primary-nav">
-            <h2 class="nav-brand">
-                <a href="#home" aria-label="Hookd AI home">
-                    <img src="asset/hookd-logo-transparent.png" alt="Hookd AI">
-                </a>
-            </h2>
-            <ul id="primaryNavigation" class="primary-navigation">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#pricing">Pricing</a></li>
-                <li><a href="page/service.html">Service</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-            <a class="signup-button" href="#pricing">View plans</a>
-            <button
-                class="menutoggle"
-                type="button"
-                aria-label="Open navigation menu"
-                aria-controls="primaryNavigation"
-                aria-expanded="false"
-            >
-                <span></span>
-                <span></span>
-                <span></span>
+<body>
+    <header class="site-header" id="home">
+        <nav class="primary-nav" aria-label="Main navigation">
+            <a class="nav-brand" href="#home" aria-label="Hookd home">
+                <img src="asset/hookd-logo-transparent.png" alt="Hookd">
+            </a>
+            <button class="menutoggle" type="button" aria-label="Open navigation menu" aria-controls="primaryNavigation" aria-expanded="false">
+                <span></span><span></span><span></span>
             </button>
+            <div class="nav-menu" id="primaryNavigation">
+                <ul>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#approach">Approach</a></li>
+                    <li><a href="#process">Process</a></li>
+                    <li><a href="#packages">Packages</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+                <a class="nav-cta" href="#contact">Get a quote</a>
+            </div>
         </nav>
+    </header>
 
-        <section class="hero-section" id="home">
-            <div class="hero-content">
-                <p class="hero-badge">Smarter connections, powered by AI</p>
-                <h1>Turn every idea into a <span>real conversation.</span></h1>
-                <p class="hero-description">
-                    Hookd AI helps you create engaging messages, discover the right audience,
-                    and build meaningful connections with confidence.
-                </p>
+    <main>
+        <section class="hero-section">
+            <div class="hero-inner">
+                <p class="hero-kicker"><span>✦ &nbsp; AI-ASSISTED</span> Social media management &amp; growth studio</p>
+                <h1>Your social media,<br>run by people.<br><em>Sharpened by AI.</em></h1>
+                <p class="hero-copy">Hookd plans, creates and publishes your content every month. We use AI-assisted research and planning to work faster and smarter, and you approve every post before it goes live.</p>
                 <div class="hero-actions">
-                    <a class="primary-button" href="#pricing">Explore plans</a>
-                    <a class="secondary-button" href="#about">Learn more</a>
+                    <a class="button button-primary" href="#contact">Get a free quote <span aria-hidden="true">→</span></a>
+                    <a class="button button-secondary" href="#process">See how we work</a>
                 </div>
-                <div class="hero-stats">
-                    <div><strong>10K+</strong><span>Happy users</span></div>
-                    <div><strong>98%</strong><span>Satisfaction</span></div>
-                    <div><strong>24/7</strong><span>AI support</span></div>
-                </div>
+                <ul class="hero-checks" aria-label="Key benefits">
+                    <li>✓ &nbsp;You approve every post</li>
+                    <li>✓ &nbsp;Monthly performance reports</li>
+                    <li>✓ &nbsp;Work directly with the founders</li>
+                </ul>
             </div>
 
-            <div class="hero-visual" aria-label="Hookd AI conversation preview">
-                <div class="glow"></div>
-                <div class="chat-card">
-                    <div class="chat-header">
-                        <div class="profile-dot"></div>
-                        <div>
-                            <strong>Hookd Assistant</strong>
-                            <span>Online</span>
-                        </div>
+            <div class="workflow-window" aria-label="Example Hookd content workflow">
+                <div class="window-bar"><div class="window-dots"><i></i><i></i><i></i></div><span>hookd / content-planner</span><b>Example workflow</b></div>
+                <div class="workflow-body">
+                    <div class="workflow-main">
+                        <div class="prompt"><b>You</b><p>Plan next month's content for a local café. Goal: more weekday visitors.</p><small>Instagram &nbsp; · &nbsp; 12 posts &nbsp; · &nbsp; 3 Reels</small></div>
+                        <div class="planner-title"><span>+</span><b>Hookd</b> <i>draft plan ready</i></div>
+                        <div class="post-row"><span>REEL</span><b>What happens before we open at 7am</b><em class="approved">Approved</em></div>
+                        <div class="post-row"><span>CAROUSEL</span><b>3 drinks our regulars always order</b><em class="approved">Approved</em></div>
+                        <div class="post-row"><span>POST</span><b>Weekday lunch offer, written to convert</b><em>Awaiting you</em></div>
+                        <div class="post-row"><span>REEL</span><b>Meet the team behind the counter</b><em>Awaiting you</em></div>
                     </div>
-                    <div class="chat-message user-message">Help me start a great conversation</div>
-                <div class="chat-message ai-message">
-                    Here are three engaging openers tailored to your audience.
+                    <aside class="workflow-side">
+                        <p class="side-label">POSTING SCHEDULE</p>
+                        <div class="calendar" aria-hidden="true">
+                            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                        </div>
+                        <div class="report-card"><b>Monthly report</b><small>Engagement</small><div class="chart"><span></span></div></div>
+                        <p class="workflow-status">✓ &nbsp;Nothing posts until you approve it</p>
+                    </aside>
                 </div>
-                    <div class="typing" aria-hidden="true" hidden><span></span><span></span><span></span></div>
             </div>
-        </div>
-    </section>
-</header>
+            <p class="workflow-caption">Illustration of how a month is planned. Not real client data.</p>
+        </section>
 
-<section class="pricing-section" id="pricing" aria-labelledby="pricing-heading">
-    <div class="pricing-heading">
-        <p class="about-eyebrow">Simple monthly plans</p>
-        <h2 id="pricing-heading">A little help goes<br><span>a long way.</span></h2>
-        <p class="pricing-intro">Choose the level of support that fits your business. Change plans as you grow.</p>
-    </div>
-
-    <div class="pricing-grid">
-        <article class="pricing-card">
-            <p class="plan-name">Starter</p>
-            <h3>€79<span>/ month</span></h3>
-            <p class="plan-description">A practical starting point for showing up consistently.</p>
-            <ul>
-                <li>12 AI-assisted post ideas each month</li>
-                <li>Captions and opening lines</li>
-                <li>One social profile</li>
-                <li>Monthly content calendar</li>
-            </ul>
-            <button type="button" disabled>Checkout coming soon</button>
-        </article>
-
-        <article class="pricing-card featured-plan">
-            <p class="plan-badge">Most popular</p>
-            <p class="plan-name">Growth</p>
-            <h3>€149<span>/ month</span></h3>
-            <p class="plan-description">More ideas and insight to build steady momentum.</p>
-            <ul>
-                <li>30 AI-assisted posts each month</li>
-                <li>Captions, hooks and content calendar</li>
-                <li>Up to three social profiles</li>
-                <li>Monthly performance insights</li>
-            </ul>
-            <button type="button" disabled>Checkout coming soon</button>
-        </article>
-
-        <article class="pricing-card">
-            <p class="plan-name">Studio</p>
-            <h3>€249<span>/ month</span></h3>
-            <p class="plan-description">Hands-on support for brands ready to do more.</p>
-            <ul>
-                <li>Unlimited AI-assisted post ideas</li>
-                <li>Up to five social profiles</li>
-                <li>Scheduling and publishing support</li>
-                <li>Monthly strategy review</li>
-            </ul>
-            <button type="button" disabled>Checkout coming soon</button>
-        </article>
-    </div>
-    <p class="pricing-note">Suggested plan details and prices are a starting point. Secure subscription checkout is not set up yet.</p>
-</section>
-
-<section class="about-section" id="about" aria-labelledby="about-heading">
-    <div class="about-content">
-        <p class="about-eyebrow">About Hookd AI</p>
-        <h2 id="about-heading">Your business has a story.<br><span>We help people stop for it.</span></h2>
-        <p class="about-description">
-            Running a business leaves little time to plan what to post. Hookd AI takes
-            that off your plate, from the first idea to the published post.
-        </p>
-        <p class="about-description">
-            We use AI for the heavy research and human judgment for the final touch,
-            so your content stays consistent and unmistakably yours.
-        </p>
-    </div>
-
-    <div class="about-grid">
-        <article class="about-grid-card">
-            <span class="about-icon" aria-hidden="true">✦</span>
-            <div class="about-text">
-                <h3>Your Vote</h3>
-                <p>We learn how to speak to <br>customer before we write a word</p>
+        <section class="industry-strip" aria-label="Industries we serve">
+            <p>BUILT FOR GROWING BUSINESSES</p>
+            <div class="industry-marquee">
+                <span>E-commerce</span><i></i><span>Startups</span><i></i><span>Local services</span><i></i><span>Restaurants &amp; cafés</span><i></i><span>Barbers &amp; salons</span><i></i><span>Beauty</span>
             </div>
-        </article>
-        <article class="about-grid-card">
-            <span class="about-icon" aria-hidden="true">↗</span>
-            <div class="about-text">
-                <h3>Always Improving</h3>
-                <p>We review what people respond to and adjust the plan</p>
-            </div>
-        </article>
-        <article class="about-grid-card">
-            <span class="about-icon" aria-hidden="true">✓</span>
-            <div class="about-text">
-                <h3>You stay in control</h3>
-                <p>You see every post and approve it <br>before it goes live.</p>
-            </div>
-        </article>
-    </div>
-</section>
+        </section>
 
-<footer class="site-footer" id="contact">
-    <div class="footer-brand">
-        <a href="#home" aria-label="Hookd AI home">
-            <img src="asset/hookd-logo-transparent.png" alt="Hookd AI">
-        </a>
-        <p>Thoughtful social media, powered by smarter ideas.</p>
-    </div>
-    <div class="footer-email" aria-label="Email Hookd AI">
-        <p class="footer-email-label">Have a project in mind?</p>
-        <a href="hookdsocialmedia@gmail.com">hello@hookdai.com <span aria-hidden="true">↗</span></a>
-    </div>
-    <nav class="footer-nav" aria-label="Footer navigation">
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#pricing">Pricing</a>
-        <a href="page/service.html">Services</a>
-    </nav>
-    <p class="footer-bottom">&copy; 2026 Hookd AI. All rights reserved.</p>
-</footer>
-<script src="index.js" defer></script>
+        <section class="services-section" id="services">
+            <div class="section-heading">
+                <p class="eyebrow">● &nbsp; SERVICES</p>
+                <h2>Everything your social<br>media needs. <em>One studio.</em></h2>
+                <p>From setting up your profiles to reviewing what worked last month, we handle the planning, creation, management and growth of your content.</p>
+            </div>
+            <div class="service-grid">
+                <article><span class="service-icon">▱</span><h3>Content creation</h3><p>Posts, carousels and Reels designed around your brand, with captions and hooks written to stop the scroll.</p><ul><li>HOOK 01 &nbsp; Nobody tells you this about running a salon</li><li>HOOK 02 &nbsp; 3 mistakes we see every new gym member make</li></ul></article>
+                <article><span class="service-icon">▣</span><h3>Strategy &amp; planning</h3><p>Industry and audience research, a monthly content plan and a consistent posting rhythm.</p><div class="tag-row"><span>Audience</span><span>Trends</span><span>Monthly plan</span></div></article>
+                <article><span class="service-icon">♙</span><h3>Setup &amp; optimisation</h3><p>Accounts created and profiles, bios and branding made professional and consistent.</p><div class="profile-mini"><b>Y</b><div><strong>Your business</strong><small>Profile optimised</small></div></div></article>
+                <article><span class="service-icon">↗</span><h3>Growth &amp; optimisation</h3><p>We research relevant audiences and potential customers, build organic growth strategies and use AI-assisted analysis to find what to improve each month.</p><div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
+                <article><span class="service-icon">◷</span><h3>Social media management</h3><p>Scheduling and publishing, keeping your page active, and monitoring account performance and engagement.</p><div class="tag-row"><span>Scheduling</span><span>Publishing</span><span>Monitoring</span></div></article>
+                <article><span class="service-icon">▥</span><h3>Monthly reporting</h3><p>A clear review of what worked, what did not and what we change next, so you always know where things stand.</p><div class="tag-row"><span>Performance</span><span>Engagement</span><span>Next steps</span></div></article>
+            </div>
+        </section>
+
+        <section class="approach-section" id="approach">
+            <div class="section-heading">
+                <p class="eyebrow">● &nbsp; OUR APPROACH</p>
+                <h2>AI-assisted. <em>Human-led.</em><br>You approve.</h2>
+                <p>AI helps us research and plan faster. People make the creative calls. And nothing goes live without your sign-off.</p>
+            </div>
+            <div class="approach-grid">
+                <article><span class="approach-badge">AI-ASSISTED</span><h3>Research &amp; ideas</h3><p>AI tools help us move quickly through the groundwork.</p><ul><li>Audience and industry research</li><li>Content ideas and hook options</li><li>Planning and workflow efficiency</li></ul></article>
+                <article><span class="approach-badge">HOOKD TEAM</span><h3>Strategy &amp; creative</h3><p>We decide what to make and make it properly.</p><ul><li>Content strategy for your goals</li><li>Design, video editing and captions</li><li>Scheduling and performance reviews</li></ul></article>
+                <article><span class="approach-badge">YOU</span><h3>Review &amp; approve</h3><p>You stay in control of your brand at every step.</p><ul><li>See every post before it is published</li><li>Request changes at any time</li><li>Monthly report on results</li></ul></article>
+            </div>
+        </section>
+
+        <section class="deliverables-section">
+            <div class="section-heading">
+                <p class="eyebrow">● &nbsp; WHAT YOU GET</p>
+                <h2>Clear deliverables,<br>every month.</h2>
+            </div>
+            <div class="deliverables-grid">
+                <article><strong>12</strong><h3>Feed posts</h3><p>Planned, designed and captioned.</p></article>
+                <article><strong>3</strong><h3>Reels</h3><p>Edited short-form video with hooks.</p></article>
+                <article><strong>1</strong><h3>Content plan</h3><p>Agreed with you before we start.</p></article>
+                <article><strong>1</strong><h3>Report</h3><p>What worked and what we change next.</p></article>
+            </div>
+            <p class="deliverables-note">Example of a typical monthly plan. Every package is tailored to your business.</p>
+        </section>
+
+        <section class="process-section" id="process">
+            <div class="section-heading">
+                <p class="eyebrow">● &nbsp; PROCESS</p>
+                <h2>From first conversation<br>to <em>monthly review.</em></h2>
+            </div>
+            <div class="process-list">
+                <article><span>01</span><div><h3>Discover</h3><p>We learn about your business, services, audience and what you want social media to achieve.</p><small>WEEK 1</small></div></article>
+                <article><span>02</span><div><h3>Plan</h3><p>We research your market and build a content strategy and monthly plan setting out what we will post and why.</p><small>WEEK 1</small></div></article>
+                <article><span>03</span><div><h3>Create &amp; approve</h3><p>We design posts, edit videos and write captions. You review everything and nothing goes live without your approval.</p><small>HOOKD CREATES · YOU APPROVE</small></div></article>
+                <article><span>04</span><div><h3>Publish &amp; improve</h3><p>We schedule and publish your content, track the results and improve the plan every month.</p><small>EVERY MONTH</small></div></article>
+            </div>
+        </section>
+
+        <section class="packages-section" id="packages">
+            <div class="section-heading">
+                <p class="eyebrow">● &nbsp; PACKAGES</p>
+                <h2>Simple monthly packages.</h2>
+                <p>Our introductory packages are a starting point. Get in touch for full details and a quote tailored to your business.</p>
+            </div>
+            <div class="package-grid">
+                <article><h3>Starter</h3><p>Get set up and posting consistently.</p><div class="price"><small>FROM</small><strong>£79</strong><span>/ month</span></div><ul><li>Profile setup and optimisation</li><li>Monthly content plan</li><li>Designed posts with captions</li><li>Scheduling and publishing</li></ul><a href="#contact">Get a quote</a></article>
+                <article class="featured"><span class="popular">MOST POPULAR</span><h3>Growth</h3><p>Post more and add short-form video.</p><div class="price"><small>FROM</small><strong>£149</strong><span>/ month</span></div><ul><li>Everything in Starter</li><li>Posts, carousels and Reels</li><li>Hooks and hashtag research</li><li>Monthly performance review</li></ul><a href="#contact">Get a quote</a></article>
+                <article><h3>Pro</h3><p>Full management and growth support.</p><div class="price"><small>FROM</small><strong>£249</strong><span>/ month</span></div><ul><li>Everything in Growth</li><li>Audience research and organic growth strategy</li><li>Trend and content opportunity research</li><li>Monthly reporting</li></ul><a href="#contact">Get a quote</a></article>
+            </div>
+            <aside class="custom-package"><div><h3>Please get in contact for details and quotes.</h3><p>Need something different? Custom packages are priced around your requirements, workload and the deliverables we agree together.</p></div><a href="#contact">Request a quote <span>→</span></a></aside>
+        </section>
+
+        <section class="team-section" id="about">
+            <div class="section-heading">
+                <p class="eyebrow">● &nbsp; THE TEAM</p>
+                <h2>Founder-led. <em>You deal with us directly.</em></h2>
+                <p>Hookd was founded by Arav and Ezra to give businesses a dedicated team behind their social media, not just someone designing posts.</p>
+            </div>
+            <div class="team-grid">
+                <article><div class="portrait portrait-arav"><span>ARAV</span></div><h3>Arav</h3><p>CO-FOUNDER · CLIENTS &amp; BUSINESS</p><div class="member-tags"><span>Client acquisition</span><span>Client communication</span><span>Business development</span><span>Marketing strategy</span></div></article>
+                <article><div class="portrait portrait-ezra"><span>EZRA</span></div><h3>Ezra</h3><p>CO-FOUNDER · RESEARCH &amp; CONTENT</p><div class="member-tags"><span>Research &amp; optimisation</span><span>Content workflows</span><span>AI tools</span><span>Service delivery</span></div></article>
+            </div>
+        </section>
+
+        <section class="faq-section" id="faq">
+            <div class="faq-heading"><p class="eyebrow">● &nbsp; FAQ</p><h2>Questions, answered.</h2></div>
+            <div class="faq-list">
+                <details open><summary>Do I get to approve content before it is posted?</summary><p>Yes. Every post, carousel and Reel is sent to you for review first. Nothing is published until you are happy with it.</p></details>
+                <details><summary>How do you use AI?</summary><p>We use AI-assisted tools to support research, content ideas, planning and workflow efficiency. Strategy, creative direction and final content are always reviewed by us, and then approved by you.</p></details>
+                <details><summary>What happens after I send an enquiry?</summary><p>We reply by email to learn more about your business and goals, then recommend a package and send you a quote. There is no obligation to go ahead.</p></details>
+                <details><summary>Can you build a package around what I need?</summary><p>Yes. Our Starter, Growth and Pro packages are a starting point. Custom packages are priced around your requirements, workload and deliverables.</p></details>
+                <details><summary>Which types of business do you work with?</summary><p>Restaurants and cafés, barbers and salons, beauty businesses, gyms, real estate, e-commerce brands, startups and local service businesses. We adapt the content and strategy to each one.</p></details>
+                <details><summary>How will I know if it is working?</summary><p>We monitor account performance and send a monthly review covering what worked, what did not and what we will change in the next month's plan.</p></details>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+        <div class="footer-brand"><img src="asset/hookd-logo-transparent.png" alt="Hookd"><p>We handle your social presence, so you can focus on your business.</p></div>
+        <div class="footer-links"><h3>EXPLORE</h3><a href="#services">Services</a><a href="#approach">Approach</a><a href="#process">Process</a><a href="#packages">Packages</a><a href="#about">About</a></div>
+        <div class="footer-contact"><h3>CONTACT</h3><a href="mailto:hookdsocialmedia@gmail.com">Get a quote</a><a href="mailto:hookdsocialmedia@gmail.com">hookdsocialmedia@gmail.com</a><a href="https://instagram.com/hookd.hq" target="_blank" rel="noopener noreferrer">Instagram @hookd.hq</a></div>
+        <div class="footer-bottom"><span>© 2026 Hookd HQ. All rights reserved.</span><span>AI-assisted social media studio</span></div>
+    </footer>
+    <script src="index.js" defer></script>
 </body>
 </html>
